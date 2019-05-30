@@ -1,5 +1,6 @@
 
 * ***[Home](https://github.com/testoxide/vbsx-Validator/wiki)***
+* ***[Technical Details](https://github.com/testoxide/vbsx-Validator/wiki/Technical-Details)***
 * ***[Launching the Tool](https://github.com/testoxide/vbsx-Validator/wiki/Launching-the-Tool)***
 * ***[Select Mode](https://github.com/testoxide/vbsx-Validator/wiki/Select-Mode)***
 * ***[Single File Mode (SFM)](https://github.com/testoxide/vbsx-Validator/wiki/Single-File-Mode-(SFM))***

@@ -11,4 +11,4 @@
 
   * ***[MFM - Validation Results](https://github.com/testoxide/vbsx-Validator/wiki/MFM---Validation-Results)***
 
-* ***[Video Demo & Overview](https://www.youtube.com/watch?v=bjuY4CBv5iM)***
+* ***[Video Demo & Overview](https://github.com/testoxide/vbsx-Validator/wiki/Video-Demo-&-Overview)***

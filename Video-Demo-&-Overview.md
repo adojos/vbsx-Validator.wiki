@@ -1,6 +1,6 @@
 &nbsp;
 <br />
-### Click the below image for Video Demo (Youtube)
+### Click below for Video Demo (Youtube)
 
 
 ***

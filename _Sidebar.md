@@ -1,6 +1,7 @@
 
 * ***[Home](https://github.com/testoxide/vbsx-Validator/wiki)***
 * ***[Dependencies and Pre-Requisite](https://github.com/testoxide/vbsx-Validator/wiki/Dependencies-and-Pre-Requisite)***
+* ***[Additional Notes](https://github.com/testoxide/vbsx-Validator/wiki/About-XSD-and-XML-Structure)***
 * ***[Technical Details](https://github.com/testoxide/vbsx-Validator/wiki/Technical-Details)***
 * ***[Launching the Tool](https://github.com/testoxide/vbsx-Validator/wiki/Launching-the-Tool)***
 * ***[Selecting Mode](https://github.com/testoxide/vbsx-Validator/wiki/Selecting-Mode)***

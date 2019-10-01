@@ -9,8 +9,8 @@
 
   * ***[SFM - Validation Success](https://github.com/testoxide/vbsx-Validator/wiki/SFM---Validation-Success)*** 
   * ***[SFM - Validation Failure](https://github.com/testoxide/vbsx-Validator/wiki/SFM---Validation-Failed)***
-* ***[Multi File Mode (MFM)](https://github.com/testoxide/vbsx-Validator/wiki/Multi-File-Mode-(MFM))***
+* ***[Bulk File Mode (BFM)](https://github.com/testoxide/vbsx-Validator/wiki/Bulk-File-Mode-(BFM))***
 
-  * ***[MFM - Validation Results](https://github.com/testoxide/vbsx-Validator/wiki/MFM---Validation-Results)***
+  * ***[BFM - Validation Results](https://github.com/testoxide/vbsx-Validator/wiki/BFM---Validation-Results)***
 
 * ***[Video Demo & Overview](https://github.com/testoxide/vbsx-Validator/wiki/Video-Demo-&-Overview)***

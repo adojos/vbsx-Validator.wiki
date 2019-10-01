@@ -2,7 +2,7 @@
 * ***[Home](https://github.com/testoxide/vbsx-Validator/wiki)***
 * ***[Dependencies and Pre-Requisite](https://github.com/testoxide/vbsx-Validator/wiki/Dependencies-and-Pre-Requisite)***
 * ***[Technical Details](https://github.com/testoxide/vbsx-Validator/wiki/Technical-Details)***
-* ***[Additional Notes](https://github.com/testoxide/vbsx-Validator/wiki/About-XSD-and-XML-Structure)***
+* ***[Additional Notes](https://github.com/testoxide/vbsx-Validator/wiki/Additional-Notes)***
 * ***[Launching the Tool](https://github.com/testoxide/vbsx-Validator/wiki/Launching-the-Tool)***
 * ***[Selecting Mode](https://github.com/testoxide/vbsx-Validator/wiki/Selecting-Mode)***
 * ***[Single File Mode (SFM)](https://github.com/testoxide/vbsx-Validator/wiki/Single-File-Mode-(SFM))***
